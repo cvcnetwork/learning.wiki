@@ -9,7 +9,7 @@ With this in mind, we need a tech stack that supports this way of product develo
 
 Ruby is a good fit in this situation, as evidenced by it's adoption in companies with products at this early stage of discovery.
 
-The community surrounding Ruby is a big contributor to being able to move fast. Rails, coupled with a large selection of other open source tools means we spend less time on boilerplate and more time writing business logic.
+The community surrounding Ruby is a big contributor to being able to move fast. Rails, coupled with a selection of other open source tools means we spend less time on boilerplate and more time writing business logic.
 
 Shipping our code is of primary importance because other parts of the business depend on our ability to improve and expand the product.
 
